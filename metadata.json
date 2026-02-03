@@ -1,0 +1,5 @@
+{
+  "name": "Win11 Script Gen",
+  "description": "A smart PowerShell script generator to clean, optimize, and speed up Windows 11 PCs, specifically tailored for post-upgrade maintenance.",
+  "requestFramePermissions": []
+}
